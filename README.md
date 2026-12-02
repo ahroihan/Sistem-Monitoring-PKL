@@ -52,7 +52,7 @@ Database backup setiap hari. Bisa download SQL kapan saja. Restore dengan 1 klik
 ---
 
 ## 🏫 Sudah Dipakai Di
-**SMKN 6 Tangerang** — [Lihat Pedoman](https://smkn6tangerang.com/epkl/show/docs)
+**SMKN 6 Tangerang**
 
 ---
 
