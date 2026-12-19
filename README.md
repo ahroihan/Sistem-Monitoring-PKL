@@ -1,6 +1,9 @@
 # Sistem-Monitoring-PKL
 [EPKL-GRADE](https://pdki-indonesia.dgip.go.id/detail/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
 
+<a href="https://github.com/ahroihan/Sistem-Monitoring-PKL" target="_blank"><img src="1796628324251.png" alt="EPKL-GRADE" title="EPKL-GRADE" style="width: 100px; text-align: center;"></a>
+<br>
+
 ## Sistem Monitoring PKL SMK
 ## Dari Absensi GPS sampai Sidang Ujian Akhir — Semua di Satu Platform
 
